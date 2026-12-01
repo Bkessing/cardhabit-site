@@ -28,6 +28,16 @@
       "permanent": true
     },
     {
+      "source": "/vs",
+      "destination": "/why",
+      "permanent": true
+    },
+    {
+      "source": "/vs/:slug*",
+      "destination": "/why",
+      "permanent": true
+    },
+    {
       "source": "/tiktok",
       "destination": "/?src=tiktok",
       "permanent": false

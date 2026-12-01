@@ -1,0 +1,78 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Nav from '../components/Nav.astro';
+import Ornament from '../components/Ornament.astro';
+import RelatedPages from '../components/RelatedPages.astro';
+import GetTheApp from '../components/GetTheApp.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+
+// One page for "why this habit app" searches. It replaced the seven /vs/
+// pages (hq #608); vercel.json sends every /vs/ URL here. It names no other
+// app, book program or brand: CardHabit is described on its own terms.
+const title = 'Why CardHabit: A Habit App That Deals You Cards, Not a Checklist';
+const description = 'What makes CardHabit different from a habit tracker: the iPhone app deals you four small habit cards every morning, a day counts when you finish one, every finished card fills your binder, and friends follow each other\'s days.';
+
+// Content last substantively changed: December 2026. Update by hand when the page changes.
+const updated = 'December 2026';
+
+const h2 = "font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:2rem;color:#2B211B;margin:0 0 1.25rem;";
+const p = 'margin:0 0 2.25rem;';
+const link = 'color:#6E1E22;text-decoration:none;border-bottom:0.5px solid rgba(156, 122, 46, 0.4);';
+---
+
+<BaseLayout title={title} description={description}>
+  <Nav />
+  <main>
+    <section style="padding:5rem 1.5rem 3rem;text-align:center;">
+      <div style="max-width:780px;margin:0 auto;">
+        <p style="font-family:'Jost',system-ui,sans-serif;font-size:10px;font-weight:500;letter-spacing:0.28em;text-transform:uppercase;color:#6E1E22;margin:0 0 1.25rem;">
+          Why CardHabit
+        </p>
+        <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(2.4rem,7vw,3.75rem);line-height:1.04;letter-spacing:-0.015em;color:#2B211B;margin:0 0 1.75rem;">
+          A habit app that <em style="color:#6E1E22;font-style:italic;">deals you the day.</em>
+        </h1>
+        <p style="font-family:'Jost',system-ui,sans-serif;font-weight:300;font-size:1.05rem;line-height:1.7;color:#574B40;max-width:620px;margin:0 auto;">
+          Most habit apps start with a blank list that you write yourself and a checkbox for each line. CardHabit starts somewhere else. Every morning it deals you four small habit cards, and you decide which of them you can handle today.
+        </p>
+        <p style="font-family:'Jost',system-ui,sans-serif;font-size:10px;font-weight:400;letter-spacing:0.1em;text-transform:uppercase;color:#645749;margin:1.5rem 0 0;">
+          Updated {updated}
+        </p>
+      </div>
+    </section>
+
+    <Ornament />
+
+    <section style="padding:3rem 1.5rem;">
+      <div style="max-width:780px;margin:0 auto;font-family:'Jost',system-ui,sans-serif;font-weight:300;font-size:1rem;line-height:1.75;color:#574B40;">
+        <h2 style={h2}>You are dealt the habits</h2>
+        <p style={p}>A checklist asks you to plan your own improvement before you have started it. CardHabit does the planning for you. The deck has five suits (Physical, Mind, Nutrition, Recovery and Connection) plus the Jokers, the wild cards, and each morning's hand of four fits on one screen. Keep what you can handle, redraw a card you cannot, and hold a card to finish it. Because the hand changes every day, the app keeps asking something slightly new of you instead of the same list you learned to ignore.</p>
+
+        <h2 style={h2}>A day counts when you finish one card</h2>
+        <p style={p}>Each card is scoped small enough to do that morning. Finishing one card is enough for the day to count, and finishing every card you kept is a clean hand. If you miss a day, nothing you have earned goes away: the cards already in your binder stay there. The system is built to survive the days you miss rather than send you back to the start.</p>
+
+        <h2 style={h2}>A collection, not a counter</h2>
+        <p style={p}>Every finished card is kept in your binder, suit by suit. Finish the same card again and it rises from bronze to silver to gold, and your strongest suit shows on your profile. Rank and XP build quietly underneath. Over weeks the binder becomes a record of what you actually did, sorted by the parts of your life you did it in.</p>
+
+        <h2 style={h2}>A deck you can shape</h2>
+        <p style={p}>You can build your deck: set a suit aside, or shuffle packs in or out. A pack adds a fixed set of cards, every card listed and never random, and gets its own page in your binder. Desk Job is free. The Stoics is twelve cards built on old Stoic practices, a one-time purchase that stays yours. A Stoic line from Marcus Aurelius, Seneca or Epictetus also sits under every hand, with its source one tap away.</p>
+
+        <h2 style={h2}>Friends in one feed</h2>
+        <p style={p}>Add friends and you follow each other's days in one feed. You see who showed up today, and they see you. Nothing about it is required: the daily hand works the same whether you add anyone or not.</p>
+
+        <h2 style={h2}>Who it suits, and who it does not</h2>
+        <p style="margin:0 0 1rem;">CardHabit suits people who want a small, varied push every morning across several parts of life at once, and who would rather collect the days they showed up than watch a number reset.</p>
+        <p style="margin:0 0 1rem;">It is not the right tool if you want to track one exact list of your own habits with no randomness, or if you are on Android: CardHabit is iPhone only.</p>
+        <p style="margin:0;">CardHabit is free to start, with an optional Pro subscription. The <a href="/faq" style={link}>FAQ</a> lists exactly what each tier includes, and <a href="/how-it-works" style={link}>How it works</a> walks through a morning's hand.</p>
+      </div>
+    </section>
+
+    <Ornament />
+
+    <RelatedPages current="/why" />
+
+    <Ornament />
+
+    <GetTheApp />
+  </main>
+  <SiteFooter />
+</BaseLayout>

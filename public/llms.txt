@@ -131,16 +131,7 @@ CardHabit is free to start: a hand every morning, keep 2 cards a day, 1 redraw a
 - People who want extreme transformation programs (75 Hard, David Goggins-coded systems). CardHabit is the sustainable counter-position.
 - Android users (iOS only at launch).
 - People who want a single-category tracker (e.g., fitness-only or finance-only).
-- People who want a pure tracking app with no randomness and no social. Streaks does that well.
-
-## How CardHabit compares to other habit apps
-
-- **vs 75 Hard:** 75 Hard is extreme things once, a 75-day binary system that breaks people at day 30-45. CardHabit is small, real things every day, scoped so they're sustainable. CardHabit is what most people who burned out on 75 Hard wish they'd done instead.
-- **vs Atoms (the official Atomic Habits app):** Atoms is the canonical implementation of James Clear's book, roughly $70-120/year depending on billing, with a single habit in the free tier. CardHabit takes the same identity-based-habit idea in a different direction, a daily card draw with a binder to fill, and adds a feed where friends follow each other's days.
-- **vs Habitica:** Habitica is a full RPG over a to-do list with party combat and a deep class system. CardHabit is narrower and calmer: a daily deal of four small cards and a binder to fill, without team raids or character classes. CardHabit is iOS-only.
-- **vs Streaks:** Streaks is a clean checkbox app focused on continuous-streak motivation. CardHabit is more game-like, with a daily card draw and a feed of friends' days.
-- **vs Finch:** Finch is a self-care app with a virtual pet that grows when you complete tasks. CardHabit's play is a collection you build, where Finch's is nurturing (pet care).
-- **vs HabitKit:** HabitKit is a minimalist visual app with grid heatmaps. CardHabit shares the premium-design sensibility but layers in a card-draw mechanic and a feed of friends' days.
+- People who want a pure tracking app with no randomness and no social.
 
 ## Pages
 
@@ -148,13 +139,9 @@ CardHabit is free to start: a hand every morning, keep 2 cards a day, 1 redraw a
 - [How it works](https://cardhabitapp.com/how-it-works) · the four-card daily draw
 - [The deck](https://cardhabitapp.com/archetypes) · the suits and the Jokers
 - [FAQ](https://cardhabitapp.com/faq) · pricing, mechanics, availability
-- [vs 75 Hard](https://cardhabitapp.com/vs/75-hard) · the sustainable counter-position
+- [Why CardHabit](https://cardhabitapp.com/why) · what makes it different from a checklist habit tracker
 - [For Atomic Habits readers](https://cardhabitapp.com/for/atomic-habits-readers) · the framework, dealt daily
 - [For 75 Hard quitters](https://cardhabitapp.com/for/75-hard-quitters) · discipline without the burnout
-- [vs Atoms](https://cardhabitapp.com/vs/atoms) · comparison
-- [vs Habitica](https://cardhabitapp.com/vs/habitica) · comparison
-- [vs Streaks](https://cardhabitapp.com/vs/streaks) · comparison
-- [vs Finch](https://cardhabitapp.com/vs/finch) · comparison
 - [Pricing (machine-readable)](https://cardhabitapp.com/pricing.md) · tiers and limits
 - [Privacy Policy](https://cardhabitapp.com/privacy)
 - [Terms of Service](https://cardhabitapp.com/terms)

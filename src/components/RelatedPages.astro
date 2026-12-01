@@ -1,5 +1,5 @@
 ---
-// Related-pages mesh for the 7 money pages (/vs/* and /for/*) plus /how-it-works.
+// Related-pages mesh for /why, the /for/* pages and /how-it-works.
 // Every money page links to all of its siblings so none is footer-only.
 interface Props {
   current?: string;
@@ -8,13 +8,7 @@ interface Props {
 const { current = '' } = Astro.props;
 
 const pages = [
-  { href: '/vs/75-hard', label: 'CardHabit vs 75 Hard' },
-  { href: '/vs/75-soft', label: 'CardHabit vs 75 Soft' },
-  { href: '/vs/behard', label: 'CardHabit vs BeHard' },
-  { href: '/vs/habitica', label: 'CardHabit vs Habitica' },
-  { href: '/vs/streaks', label: 'CardHabit vs Streaks' },
-  { href: '/vs/finch', label: 'CardHabit vs Finch' },
-  { href: '/vs/atoms', label: 'CardHabit vs Atoms' },
+  { href: '/why', label: 'Why CardHabit' },
   { href: '/for/75-hard-quitters', label: 'If you quit 75 Hard' },
   { href: '/for/atomic-habits-readers', label: 'If you read Atomic Habits' },
   { href: '/for/morning-routine', label: 'For morning routines' },
