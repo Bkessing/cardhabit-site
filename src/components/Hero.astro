@@ -1,10 +1,11 @@
 ---
+import { storeLink } from '../lib/storeLink';
 // Hero: today's hand of four look Z cards fanned on the linen table, with the
 // identity line (decided 2026-11-10) and the canonical entity sentence
 // (updated for the 2.0 four-card hand). Real card titles from the live deck.
 import ZCard from './ZCard.astro';
 
-const STORE_URL = 'https://apps.apple.com/app/id6768107296';
+const STORE_URL = storeLink('cardhabit-site');
 
 const hand = [
   { suit: 'physical', title: 'Open Air', finish: 'plain', done: true },
