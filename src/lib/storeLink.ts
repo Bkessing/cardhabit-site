@@ -11,7 +11,7 @@ export const APPLE_PROVIDER_TOKEN = '';
 export const APP_ID = '6768107296';
 
 /** Untagged canonical listing, for structured data and press copy. */
-export const STORE_URL_CANONICAL = 'https://apps.apple.com/us/app/cardhabit-tcg-habit-tracker/id6768107296';
+export const STORE_URL_CANONICAL = 'https://apps.apple.com/app/id6768107296';
 
 export type Campaign = 'cardhabit-site' | 'cardhabit-invite' | 'cardhabit-share';
 
