@@ -38,6 +38,16 @@
       "permanent": true
     },
     {
+      "source": "/for/75-hard-quitters",
+      "destination": "/why",
+      "permanent": true
+    },
+    {
+      "source": "/for/atomic-habits-readers",
+      "destination": "/why",
+      "permanent": true
+    },
+    {
       "source": "/tiktok",
       "destination": "/?src=tiktok",
       "permanent": false

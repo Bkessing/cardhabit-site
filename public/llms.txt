@@ -2,7 +2,7 @@
 
 CardHabit is an iOS daily challenge app built on trading-card-game mechanics: every morning it deals you four small habit cards, and you keep what you can handle that day.
 
-> CardHabit is a daily card draw for your life. Every morning you're dealt four small cards, you keep what you can handle, and finished cards fill your binder. It is built for the second time around: for people who read Atomic Habits, tried 75 Hard, burned out, and want a sustainable system. The goal is small, real things every day, not extreme things once. Each card is scoped small enough to actually do every morning, and the system survives missed days. Available now on the iOS App Store.
+> CardHabit is a daily card draw for your life. Every morning you're dealt four small cards, you keep what you can handle, and finished cards fill your binder. It is built for the second time around: for people who tried an all-or-nothing challenge, burned out, and want a sustainable system. The goal is small, real things every day, not extreme things once. Each card is scoped small enough to actually do every morning, and the system survives missed days. Available now on the iOS App Store.
 
 ## Disambiguation
 
@@ -59,8 +59,8 @@ Everything earned before 2.0 stays: rank, XP, streak and finished cards.
 
 **Discipline without extreme sacrifice.** CardHabit is built for the audience between two failed solutions:
 
-- People who read Atomic Habits know small actions compound, but the book has no daily prompt, no friends, no system to push past your own ceiling.
-- People who did 75 Hard know hard things work, but the program has no sustainability, breaks people in 30-45 days, and offers no mechanism for the day after Day 75.
+- People who read about habits know small actions compound, but a book has no daily prompt, no friends, no system to push past your own ceiling.
+- People who finished or quit an all-or-nothing challenge know hard things work, but a pass-or-fail program offers nothing for the day after it ends.
 
 CardHabit is the third path: small, real daily cards, sustained over months and years, with your friends' days in one feed. It is neither solo grind nor soft self-care. It asks for hard things, every day, with no finish line.
 
@@ -88,15 +88,15 @@ Current Pro prices are shown in the App Store listing.
 
 ### What is CardHabit?
 
-CardHabit is an iOS daily challenge app built on trading-card-game mechanics: every morning it deals you four small habit cards, and you keep what you can handle that day. Think of it as a daily card draw for your life: finished cards fill your binder. It is built for people who read Atomic Habits, tried 75 Hard, and want a sustainable system instead of an extreme one.
+CardHabit is an iOS daily challenge app built on trading-card-game mechanics: every morning it deals you four small habit cards, and you keep what you can handle that day. Think of it as a daily card draw for your life: finished cards fill your binder. It is built for people who want a sustainable system instead of an extreme one.
 
 ### Is CardHabit the same as Habit Card or cardhabit.com?
 
 No. Habit Card is a different product, an Android tile-grid tracker with no card mechanics and no relation to CardHabit. cardhabit.com is an unrelated business; CardHabit's only website is cardhabitapp.com. The exact App Store listing is "CardHabit: Daily Habit Cards" (ID 6768107296).
 
-### Is this another 75 Hard?
+### Is this another all-or-nothing challenge?
 
-No, and the difference is the point. 75 Hard asks for extreme things once, over a 75-day pass-or-fail run. CardHabit asks for small, real things every day: each card is scoped small enough to actually do every morning, and the system survives missed days instead of sending you back to Day 1.
+No, and the difference is the point. A pass-or-fail challenge asks for extreme things once, and one miss sends you back to Day 1. CardHabit asks for small, real things every day: each card is scoped small enough to actually do every morning, and the system survives missed days instead of starting you over.
 
 ### What if I miss a day?
 
@@ -120,15 +120,15 @@ CardHabit is free to start: a hand every morning, keep 2 cards a day, 1 redraw a
 
 ## Best for
 
-- People who read **Atomic Habits**, Tiny Habits, or The Power of Habit and want a daily system.
-- People who **tried 75 Hard** and burned out, and want sustainable instead of extreme.
+- People who have read about habits and want a daily system.
+- People who **tried an all-or-nothing challenge** and burned out, and want sustainable instead of extreme.
 - 25-40, **second-time-around habit builders** who know small things compound but need a daily prompt to stick with them.
 - iOS users who appreciate **premium-feel, card-deck design** over utilitarian checkbox apps.
 - People building habits across **several parts of life** at once (body, mind, food, rest, people) rather than one category.
 
 ## Not for
 
-- People who want extreme transformation programs (75 Hard, David Goggins-coded systems). CardHabit is the sustainable counter-position.
+- People who want extreme transformation programs. CardHabit is the sustainable counter-position.
 - Android users (iOS only at launch).
 - People who want a single-category tracker (e.g., fitness-only or finance-only).
 - People who want a pure tracking app with no randomness and no social.
@@ -140,8 +140,6 @@ CardHabit is free to start: a hand every morning, keep 2 cards a day, 1 redraw a
 - [The deck](https://cardhabitapp.com/archetypes) · the suits and the Jokers
 - [FAQ](https://cardhabitapp.com/faq) · pricing, mechanics, availability
 - [Why CardHabit](https://cardhabitapp.com/why) · what makes it different from a checklist habit tracker
-- [For Atomic Habits readers](https://cardhabitapp.com/for/atomic-habits-readers) · the framework, dealt daily
-- [For 75 Hard quitters](https://cardhabitapp.com/for/75-hard-quitters) · discipline without the burnout
 - [Pricing (machine-readable)](https://cardhabitapp.com/pricing.md) · tiers and limits
 - [Privacy Policy](https://cardhabitapp.com/privacy)
 - [Terms of Service](https://cardhabitapp.com/terms)
