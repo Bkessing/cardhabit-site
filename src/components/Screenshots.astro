@@ -5,16 +5,18 @@
 interface Props {
   /** Drop the eyebrow and heading when the page already has its own. */
   bare?: boolean;
+  /** Wrap each screenshot in a link to its full-size file (press page). */
+  full?: boolean;
 }
-const { bare = false } = Astro.props;
+const { bare = false, full = false } = Astro.props;
 
 const shots = [
-  { src: '/app/v2/01-four-cards.jpg', alt: 'Four cards. Every morning.' },
-  { src: '/app/v2/02-hold-to-finish.jpg', alt: 'Hold to finish.' },
-  { src: '/app/v2/03-keep-every-card.jpg', alt: 'Keep every card.' },
-  { src: '/app/v2/04-build-your-deck.jpg', alt: 'Build your own deck.' },
-  { src: '/app/v2/05-shuffle-in-a-pack.jpg', alt: 'Shuffle in a pack.' },
-  { src: '/app/v2/06-small-wins.jpg', alt: 'Small wins. Every day.' },
+  { src: '/app/v2/01-four-cards.jpg', full: '/press/shots/cardhabit-01-four-cards.jpg', alt: 'Four cards. Every morning.' },
+  { src: '/app/v2/02-hold-to-finish.jpg', full: '/press/shots/cardhabit-02-hold-to-finish.jpg', alt: 'Hold to finish.' },
+  { src: '/app/v2/03-keep-every-card.jpg', full: '/press/shots/cardhabit-03-keep-every-card.jpg', alt: 'Keep every card.' },
+  { src: '/app/v2/04-build-your-deck.jpg', full: '/press/shots/cardhabit-04-build-your-deck.jpg', alt: 'Build your own deck.' },
+  { src: '/app/v2/05-shuffle-in-a-pack.jpg', full: '/press/shots/cardhabit-05-shuffle-in-a-pack.jpg', alt: 'Shuffle in a pack.' },
+  { src: '/app/v2/06-small-wins.jpg', full: '/press/shots/cardhabit-06-small-wins.jpg', alt: 'Small wins. Every day.' },
 ];
 ---
 
@@ -28,15 +30,21 @@ const shots = [
     <ul class="fade-in shots" aria-label="CardHabit screenshots">
       {shots.map((s, i) => (
         <li class="shot">
-          <img
-            src={s.src}
-            alt={s.alt}
-            width="600"
-            height="1304"
-            loading={i < 2 ? 'eager' : 'lazy'}
-            decoding="async"
-            class="warm-shadow"
-          />
+          {full ? (
+            <a href={s.full}>
+              <img src={s.src} alt={s.alt} width="600" height="1304" loading="lazy" decoding="async" class="warm-shadow" />
+            </a>
+          ) : (
+            <img
+              src={s.src}
+              alt={s.alt}
+              width="600"
+              height="1304"
+              loading={i < 2 ? 'eager' : 'lazy'}
+              decoding="async"
+              class="warm-shadow"
+            />
+          )}
         </li>
       ))}
     </ul>
