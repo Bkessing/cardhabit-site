@@ -13,7 +13,7 @@ export const APP_ID = '6768107296';
 /** Untagged canonical listing, for structured data and press copy. */
 export const STORE_URL_CANONICAL = 'https://apps.apple.com/app/id6768107296';
 
-export type Campaign = 'cardhabit-site' | 'cardhabit-invite' | 'cardhabit-share';
+export type Campaign = 'cardhabit-site' | 'cardhabit-invite' | 'cardhabit-share' | 'cardhabit-press';
 
 export function storeLink(ct: Campaign): string {
   const params = new URLSearchParams();
