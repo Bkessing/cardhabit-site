@@ -17,6 +17,17 @@
   ],
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.cardhabitapp.com"
+        }
+      ],
+      "destination": "https://cardhabitapp.com/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
